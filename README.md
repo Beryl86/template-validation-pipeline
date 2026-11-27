@@ -42,5 +42,5 @@ python process_submissions.py --input submissions --output outputs
 - All sample data is simulated. The workbook layout is simplified, not a real survey template.
 - New validation rules can be added as small, separate checks without changing the reading or
   combining code.
-- Possible next steps: age-cohort consistency checks, recalculating indicators, and a Streamlit or
+- Possible next steps: age-cohort consistency checks, recalculating indicators and a Streamlit or
   Shiny front end so non-programmers can upload workbooks and download the problem log.
