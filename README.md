@@ -19,17 +19,17 @@ total, one has a blank cell). To use your own files, put `.xlsx` workbooks with 
 
 What it does:
 1. Reads every `.xlsx` file in `submissions/`.
-2. Checks for blank cells, and that `Total = Male + Female`.
+2. Checks for blank cells and that `Total = Male + Female`.
 3. Combines all files into one table.
 
 Outputs:
-- `combined_data.csv`: all rows from all files, with a `Country` column
-- `problems.csv`: one line per problem found, with the file name and Excel row number
+- `combined_data.csv`: all rows from all files with a `Country` column
+- `problems.csv`: one line per problem found with the file name and Excel row number
 
 ## More complete version
 
 `process_submissions.py` extends the same idea:
-- checks required sheets and columns, and handles corrupt files without stopping
+- checks required sheets and columns and handles corrupt files without stopping
 - more rules: valid years, non-negative values, enrolment-to-population plausibility
 - outputs `consolidated_enrolment.csv`, `validation_log.csv` and `country_status.csv` (PASS / REVIEW / FAIL)
 
