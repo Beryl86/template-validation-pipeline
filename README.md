@@ -2,7 +2,7 @@
 
 Small Python examples showing how to process many Excel workbooks (for example, one per country)
 into one validated dataset. The idea mirrors dynamic-template data collection: every submission is
-read, checked against rules, and consolidated, and every problem is logged.
+read, checked against rules and consolidated, and every problem is logged.
 
 ## Quick start (simple version)
 
